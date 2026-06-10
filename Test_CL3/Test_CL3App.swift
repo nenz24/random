@@ -11,7 +11,7 @@ import SwiftUI
 struct Test_CL3App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomepageView()
         }
     }
 }
